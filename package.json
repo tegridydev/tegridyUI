@@ -1,0 +1,64 @@
+{
+  "name": "tegridyui",
+  "version": "0.4.3",
+  "private": true,
+  "type": "module",
+  "description": "Native TypeScript UI components and a customisable workspace.",
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "example": "bun run dev",
+    "build": "tsc -p tsconfig.lib.json && bun run scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:browser": "bun run scripts/build.ts --tests"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.8.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/library/index.d.ts",
+      "import": "./lib/library/index.js"
+    },
+    "./styles.css": "./lib/styles.css",
+    "./core": {
+      "types": "./lib/library/core.d.ts",
+      "import": "./lib/library/core.js"
+    },
+    "./layout": {
+      "types": "./lib/library/layout.d.ts",
+      "import": "./lib/library/layout.js"
+    },
+    "./controls": {
+      "types": "./lib/library/controls.d.ts",
+      "import": "./lib/library/controls.js"
+    },
+    "./data": {
+      "types": "./lib/library/data.d.ts",
+      "import": "./lib/library/data.js"
+    },
+    "./material": {
+      "types": "./lib/library/material.d.ts",
+      "import": "./lib/library/material.js"
+    }
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "docs/api.md"
+  ],
+  "types": "./lib/library/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "author": "tegridydev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tegridydev/tegridyUI.git"
+  },
+  "homepage": "https://github.com/tegridydev"
+}
